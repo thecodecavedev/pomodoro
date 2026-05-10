@@ -11,9 +11,11 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
+    "start": "electron . --disable-gpu --disable-gpu-compositing --no-sandbox",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "electron": "^42.0.1"
+    "electron": "^33.4.11",
+    "electron-positioner": "^4.1.0"
   }
 }

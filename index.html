@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+  <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close" />
+  <title>Pomodoro</title>
+</head>
+
+<body>
+  <div class="top-bar">
+    <div class="drag-area">1</div>
+    <a href="" class="close"><img src="close.svg" alt="" srcset=""></a>
+  </div>
+  <div class="body">
+    <h1 id="timer">0:00</h1>
+    <button id="start_btn">Start</button>
+  </div>
+
+  <script src="render.js"></script>
+</body>
+
+</html>
